@@ -1,4 +1,11 @@
-.DS_Store
+# Theos/build artifacts
 .theos/
-packages/
+build.log
+*.deb
+*.ipa
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
 
