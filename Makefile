@@ -20,5 +20,5 @@ after-install::
 	install.exec "killall -9 SpringBoard"
 
 # Comentado para evitar compilación doble
-# SUBPROJECTS += dvirtualhome
-# include $(THEOS_MAKE_PATH)/aggregate.mk
+ SUBPROJECTS += dvirtualhome
+ include $(THEOS_MAKE_PATH)/aggregate.mk
